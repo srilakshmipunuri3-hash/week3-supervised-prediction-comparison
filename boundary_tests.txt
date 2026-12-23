@@ -1,0 +1,5 @@
+single_row: True (predictions=[46.81])
+zero_values: True (predictions=[40.26])
+negative_value: True (predictions=[56.73])
+duplicate_rows: True (predictions=[54.9, 54.9])
+empty_input: correctly raised ValueError

@@ -1,0 +1,26 @@
+{
+  "classification_selected_model": "SVM",
+  "classification_heldout_accuracy": 0.9778,
+  "regression_best_by_rmse": "Polynomial Regression (degree 2)",
+  "classification_features": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280/od315_of_diluted_wines",
+    "proline"
+  ],
+  "classification_target": "wine cultivar category (0, 1, 2)",
+  "regression_features": [
+    "study_hours",
+    "practice_tasks"
+  ],
+  "regression_target": "fictional numeric score"
+}
